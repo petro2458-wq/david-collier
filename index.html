@@ -75,6 +75,8 @@ section { display: grid; gap: 20px; }
 
 /* Hero */
 .hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 40px; align-items: start; }
+.tagline { font-family: var(--font-display, inherit); font-size: 1.15rem; line-height: 1.3; color: var(--text, inherit); margin: 6px 0 4px; }
+@media (max-width: 520px) { .tagline { font-size: 1rem; } }
 .id-row { display: flex; align-items: center; gap: 18px; }
 .portrait { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 1px solid var(--line, rgba(0,0,0,.12)); }
 @media (max-width: 520px) { .portrait { width: 72px; height: 72px; } .id-row { gap: 14px; } }
@@ -233,6 +235,7 @@ sync();b.addEventListener('click',function(){var d=r.dataset.theme!=='dark';if(d
         <img class="portrait" src="/david-collier.jpg" width="96" height="96" alt="David Collier">
         <div class="name-block">
           <div class="eyebrow">David C. Collier · Petroleum Engineer</div>
+          <div class="tagline">Subsurface and asset leader. Building AI into E&amp;P.</div>
           <div class="eyebrow geo">Permian · Gulf of Mexico · Equatorial Guinea · Ghana · Norway</div>
         </div>
       </div>
