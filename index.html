@@ -66,7 +66,7 @@ a { color: var(--accent); text-underline-offset: 3px; }
 a:focus-visible, button:focus-visible, textarea:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
 .eyebrow { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); display: flex; align-items: center; gap: 12px; }
 .eyebrow::before { content: ""; width: 32px; height: 1px; background: currentColor; }
-.name-block { display: grid; gap: 6px; }
+.name-block { display: grid; gap: 4px; min-width: 0; }
 .eyebrow.geo { padding-left: 0; letter-spacing: 0.1em; }
 .eyebrow.geo::before { display: none; }
 .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
@@ -75,10 +75,12 @@ section { display: grid; gap: 20px; }
 
 /* Hero */
 .hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 40px; align-items: start; }
-.tagline { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); padding-left: 44px; line-height: 1.5; }
-.id-row { display: flex; align-items: center; gap: 18px; }
+.pname { font-family: var(--font-body); font-size: 1.6rem; font-weight: 600; line-height: 1.15; color: var(--fg); }
+.tagline { font-size: 1rem; line-height: 1.4; color: var(--fg); }
+.geo-line { font-size: 0.9rem; line-height: 1.4; color: var(--muted); }
+.id-row { display: flex; align-items: center; gap: 20px; }
 .portrait { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 1px solid var(--line, rgba(0,0,0,.12)); }
-@media (max-width: 520px) { .portrait { width: 72px; height: 72px; } .id-row { gap: 14px; } }
+@media (max-width: 520px) { .portrait { width: 72px; height: 72px; } .id-row { gap: 14px; } .pname { font-size: 1.35rem; } .tagline { font-size: 0.95rem; } .geo-line { font-size: 0.85rem; } }
 .hero-text { display: grid; gap: 18px; min-width: 0; }
 .lede { font-size: 1.2rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
@@ -233,11 +235,11 @@ sync();b.addEventListener('click',function(){var d=r.dataset.theme!=='dark';if(d
       <div class="id-row">
         <img class="portrait" src="/david-collier.jpg" width="96" height="96" alt="David Collier">
         <div class="name-block">
-          <div class="eyebrow">David C. Collier · Petroleum Engineer</div>
+          <div class="pname">David C. Collier</div>
           <div class="tagline">Subsurface and asset leader. Building AI into E&amp;P.</div>
+          <div class="geo-line">Permian | Gulf of Mexico | Equatorial Guinea | Ghana | Norway</div>
         </div>
       </div>
-      <div class="eyebrow geo">Permian · Gulf of Mexico · Equatorial Guinea · Ghana · Norway</div>
       <h1>From the Permian to deepwater West Africa. <em>23 years leading production and subsurface teams.</em></h1>
       <p class="lede">Reservoir engineer to Vice President, Global Production, across 15 years at Hess and 8 at Kosmos Energy. I'm returning to petroleum engineering for a long-term role, and I can start right away.</p>
       <div class="actions">
