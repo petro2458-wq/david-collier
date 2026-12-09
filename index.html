@@ -55,7 +55,7 @@ body {
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
 }
-.wrap { max-width: 1040px; margin: 0 auto; padding-block: 40px 64px; display: grid; gap: 72px; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 28px 64px; display: grid; gap: 72px; }
 h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; line-height: 1.15; }
 h1 { font-size: clamp(2.1rem, 4.4vw, 3.1rem); font-weight: 400; line-height: 1.1; }
 h1 em { color: var(--accent); font-style: italic; display: block; }
@@ -106,7 +106,7 @@ section { display: grid; gap: 20px; }
 .figure .what { font-size: 0.95rem; line-height: 1.4; color: var(--fg); }
 
 /* Site nav */
-.sitenav { position: sticky; top: 0; z-index: 40; display: flex; gap: 4px; align-items: center; overflow-x: auto; white-space: nowrap; padding: 10px 130px 10px 0; background: var(--bg); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-block: -24px; scrollbar-width: none; }
+.sitenav { position: sticky; top: 0; z-index: 40; display: flex; gap: 4px; align-items: center; overflow-x: auto; white-space: nowrap; max-width: 1040px; margin: 0 auto; padding: 10px 130px 10px 0; background: var(--bg); border-bottom: 1px solid var(--line); scrollbar-width: none; }
 .sitenav::-webkit-scrollbar { display: none; }
 .sitenav a { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); text-decoration: none; padding: 8px 12px; border-bottom: 2px solid transparent; }
 .sitenav a:hover, .sitenav a.on { color: var(--accent); border-bottom-color: var(--accent); }
@@ -218,7 +218,7 @@ footer p { max-width: none; }
   .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .figure .num { font-size: 2rem; }
   .figure .num.t { font-size: 1.4rem; }
-  .sitenav { padding-right: 0; margin-block: -16px; }
+  .sitenav { padding-right: 52px; }
   .sitenav a { padding: 8px 10px; }
   .skills, .two-col, .acc { grid-template-columns: minmax(0, 1fr); }
   .wrap { gap: 56px; padding-block: 28px 48px; }
@@ -242,6 +242,9 @@ footer p { max-width: none; }
 function sync(){var d=r.dataset.theme==='dark';l.textContent=d?'Light':'Dark';b.setAttribute('aria-pressed',d);b.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');}
 sync();b.addEventListener('click',function(){var d=r.dataset.theme!=='dark';if(d)r.dataset.theme='dark';else delete r.dataset.theme;try{localStorage.setItem('theme',d?'dark':'light')}catch(e){}sync();});})();
 </script>
+<nav class="sitenav" aria-label="Page sections">
+    <a href="#story">Story</a><a href="#accomplishments">Accomplishments</a><a href="#experience">Career log</a><a href="#skills">Skills</a><a href="#beyond">Trading and AI</a><a href="#how">How I work</a><a href="#references">References</a><a href="#contact">Contact</a>
+  </nav>
 <div class="wrap">
 
   <header class="hero">
@@ -311,17 +314,14 @@ sync();b.addEventListener('click',function(){var d=r.dataset.theme!=='dark';if(d
 
   <section aria-label="Key figures">
     <div class="figures">
-      <div class="figure"><div class="disc">Hands-on first</div><div class="num t">Wellhead</div><div class="what">Waterflood, gravel packs and subsea pumps early, then up to Vice President, Global Production</div></div>
-      <div class="figure ops"><div class="disc">Ran the operation</div><div class="num t">Ceiba + Okume</div><div class="what">Operated deepwater: wells to first oil, 30,000+ bopd wells I started up, Okume Complex ramped to 80,000 bopd</div></div>
-      <div class="figure ops"><div class="disc">Partner seat</div><div class="num t">Jubilee + TEN</div><div class="what">100,000 bopd at Jubilee. Gas handling, a failed turret bearing, and integrity on two FPSOs</div></div>
-      <div class="figure ops"><div class="disc">Governance</div><div class="num t">HSE to the Board</div><div class="what">Headed our representation on the management committees of multiple assets in Norway and Ghana</div></div>
-      <div class="figure"><div class="disc">Engagement</div><div class="num t">NOCs to majors</div><div class="what">GNPC, GEPetrol in Equatorial Guinea, and the ministries, alongside BP, Tullow, MODEC and the boards of Hess and Kosmos</div></div>
-      <div class="figure"><div class="disc">Deals</div><div class="num t">Acquisitions</div><div class="what">Evaluated and supported acquisitions, valuing each asset and weighing every risk around it</div></div>
+      <div class="figure"><div class="disc">Hands-on first</div><div class="num t">Wellhead to seabed</div><div class="what">Reservoir work on a Permian waterflood, gravel packs pumped in South Louisiana, then subsea work at Ceiba: ROV operations, tree installations, subsea controls and flying-lead repairs, pump retrieval, and a 20-person, 30-day subsea inspection campaign.</div></div>
+      <div class="figure ops"><div class="disc">Ran the operation</div><div class="num t">Ceiba + Okume</div><div class="what">Ran daily operations at Ceiba: 40,000 bopd from 30 deepwater subsea wells, including wells with 30,000+ bopd of productivity that I started up myself. Took the $1B, 32-well Okume Complex to and through first oil and up to 80,000 bopd.</div></div>
+      <div class="figure ops"><div class="disc">Partner seat</div><div class="num t">Jubilee + TEN</div><div class="what">Kept Jubilee at 100,000 bopd through delayed gas export, injection limits, a rising gas-oil ratio, and more than three years of heading control after the turret bearing failed. Built the TEN development plan, and reset the FPSO operations contract with MODEC.</div></div>
+      <div class="figure ops"><div class="disc">Governance</div><div class="num t">HSE to the Board</div><div class="what">Held HSE and integrity responsibility for two FPSOs in Ghana and reported it to the Board. Headed Kosmos's representation on the management committees of the Ghana assets, and Hess's on the Norwegian assets.</div></div>
+      <div class="figure"><div class="disc">Engagement</div><div class="num t">NOCs to majors</div><div class="what">Worked extensively with GNPC, GEPetrol in Equatorial Guinea, and the host-government ministries. Negotiated and aligned with BP, Tullow and MODEC, and presented to the boards of Hess and Kosmos.</div></div>
+      <div class="figure"><div class="disc">Deals</div><div class="num t">Acquisitions</div><div class="what">Evaluated multiple assets for acquisition, valuing each on its own and then weighing every risk around it, including the people needed to run it. Evaluated the LLOG acquisition, then worked its wells.</div></div>
     </div>
   </section>
-  <nav class="sitenav" aria-label="Page sections">
-    <a href="#story">Story</a><a href="#accomplishments">Accomplishments</a><a href="#experience">Career log</a><a href="#skills">Skills</a><a href="#beyond">Trading and AI</a><a href="#how">How I work</a><a href="#references">References</a><a href="#contact">Contact</a>
-  </nav>
 
   <section id="story">
     <div class="section-head"><div class="eyebrow">About</div><h2>My story, in chapters</h2></div>
