@@ -94,16 +94,16 @@ section { display: grid; gap: 20px; }
 .video strong { display: block; color: var(--fg); font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 4px; }
 
 /* Key figures */
-.figures { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; }
+.figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 28px; }
 .figure { padding: 14px 0 0; display: grid; gap: 6px; align-content: start; border-top: 3px solid var(--line); min-width: 0; }
 .figure.ops { border-top-color: var(--accent); }
 .figure .disc { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
 .figure.ops .disc { color: var(--accent); }
 .figure .num { font-family: var(--font-display); font-size: 2.35rem; font-weight: 500; line-height: 1.05; color: var(--fg); }
 .figure.ops .num { color: var(--accent); }
-.figure .num.t { font-size: 1.55rem; line-height: 1.15; }
+.figure .num.t { font-size: 1.9rem; line-height: 1.15; }
 .figure .num small { font-family: var(--font-body); font-size: 0.8rem; color: var(--muted); margin-left: 5px; font-weight: 400; }
-.figure .what { font-size: 0.88rem; line-height: 1.4; color: var(--fg); }
+.figure .what { font-size: 0.95rem; line-height: 1.4; color: var(--fg); }
 
 /* Site nav */
 .sitenav { position: sticky; top: 0; z-index: 40; display: flex; gap: 4px; align-items: center; overflow-x: auto; white-space: nowrap; padding: 10px 130px 10px 0; background: var(--bg); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-block: -24px; scrollbar-width: none; }
@@ -218,7 +218,6 @@ footer p { max-width: none; }
   .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .figure .num { font-size: 2rem; }
   .figure .num.t { font-size: 1.4rem; }
-  .figure:last-child { grid-column: 1 / -1; }
   .sitenav { padding-right: 0; margin-block: -16px; }
   .sitenav a { padding: 8px 10px; }
   .skills, .two-col, .acc { grid-template-columns: minmax(0, 1fr); }
@@ -314,9 +313,10 @@ sync();b.addEventListener('click',function(){var d=r.dataset.theme!=='dark';if(d
     <div class="figures">
       <div class="figure"><div class="disc">Hands-on first</div><div class="num t">Wellhead</div><div class="what">Waterflood, gravel packs and subsea pumps early, then up to Vice President, Global Production</div></div>
       <div class="figure ops"><div class="disc">Ran the operation</div><div class="num t">Ceiba + Okume</div><div class="what">Operated deepwater: wells to first oil, 30,000+ bopd wells I started up, Okume Complex ramped to 80,000 bopd</div></div>
-      <div class="figure ops"><div class="disc">Partner seat</div><div class="num t">Jubilee + TEN</div><div class="what">100,000 bopd at Jubilee. HSE, integrity and gas handling across two FPSOs, gas export limits and a failed turret bearing</div></div>
-      <div class="figure"><div class="disc">Engagement</div><div class="num t">NOCs to majors</div><div class="what">Governments, Ghana's national oil company, BP, Tullow, MODEC, and the boards of Hess and Kosmos</div></div>
-      <div class="figure"><div class="disc">Reach</div><div class="num">7<small>countries</small></div><div class="what">Big fields in the US, Norway, Ghana, Equatorial Guinea, Algeria, Libya and Gabon</div></div>
+      <div class="figure ops"><div class="disc">Partner seat</div><div class="num t">Jubilee + TEN</div><div class="what">100,000 bopd at Jubilee. Gas handling, a failed turret bearing, and integrity on two FPSOs</div></div>
+      <div class="figure ops"><div class="disc">Governance</div><div class="num t">HSE to the Board</div><div class="what">Headed our representation on the management committees of multiple assets in Norway and Ghana</div></div>
+      <div class="figure"><div class="disc">Engagement</div><div class="num t">NOCs to majors</div><div class="what">GNPC, GEPetrol in Equatorial Guinea, and the ministries, alongside BP, Tullow, MODEC and the boards of Hess and Kosmos</div></div>
+      <div class="figure"><div class="disc">Deals</div><div class="num t">Acquisitions</div><div class="what">Evaluated and supported acquisitions, valuing each asset and weighing every risk around it</div></div>
     </div>
   </section>
   <nav class="sitenav" aria-label="Page sections">
