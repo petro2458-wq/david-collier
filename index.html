@@ -101,6 +101,7 @@ section { display: grid; gap: 20px; }
 .figure.ops .disc { color: var(--accent); }
 .figure .num { font-family: var(--font-display); font-size: 2.35rem; font-weight: 500; line-height: 1.05; color: var(--fg); }
 .figure.ops .num { color: var(--accent); }
+.figure .num.t { font-size: 1.55rem; line-height: 1.15; }
 .figure .num small { font-family: var(--font-body); font-size: 0.8rem; color: var(--muted); margin-left: 5px; font-weight: 400; }
 .figure .what { font-size: 0.88rem; line-height: 1.4; color: var(--fg); }
 
@@ -216,6 +217,8 @@ footer p { max-width: none; }
   .hero { grid-template-columns: minmax(0, 1fr); }
   .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .figure .num { font-size: 2rem; }
+  .figure .num.t { font-size: 1.4rem; }
+  .figure:last-child { grid-column: 1 / -1; }
   .sitenav { padding-right: 0; margin-block: -16px; }
   .sitenav a { padding: 8px 10px; }
   .skills, .two-col, .acc { grid-template-columns: minmax(0, 1fr); }
@@ -309,11 +312,11 @@ sync();b.addEventListener('click',function(){var d=r.dataset.theme!=='dark';if(d
 
   <section aria-label="Key figures">
     <div class="figures">
-      <div class="figure ops"><div class="disc">Operations</div><div class="num">30,000+<small>bopd</small></div><div class="what">Deepwater wells I personally started up</div></div>
-      <div class="figure ops"><div class="disc">Production</div><div class="num">100,000<small>bopd</small></div><div class="what">Jubilee, kept producing through gas limits and a failed turret bearing</div></div>
-      <div class="figure"><div class="disc">Subsurface</div><div class="num">$1B<small>capex</small></div><div class="what">Okume Complex: 32 wells, to and through first oil, ramped to 80,000 bopd</div></div>
-      <div class="figure"><div class="disc">Leadership</div><div class="num">120,000<small>bopd</small></div><div class="what">Hess Africa, 30% of company production, with 39 geoscientists and engineers</div></div>
-      <div class="figure"><div class="disc">Partner seat</div><div class="num">$600MM<small>/yr</small></div><div class="what">Valhall capital influenced as BP's partner, on Hess's largest asset</div></div>
+      <div class="figure"><div class="disc">Hands-on first</div><div class="num t">Wellhead</div><div class="what">Waterflood, gravel packs and subsea pumps early, then up to Vice President, Global Production</div></div>
+      <div class="figure ops"><div class="disc">Ran the operation</div><div class="num t">Ceiba + Okume</div><div class="what">Operated deepwater: wells to first oil, 30,000+ bopd wells I started up, Okume Complex ramped to 80,000 bopd</div></div>
+      <div class="figure ops"><div class="disc">Partner seat</div><div class="num t">Jubilee + TEN</div><div class="what">100,000 bopd at Jubilee. HSE, integrity and gas handling across two FPSOs, gas export limits and a failed turret bearing</div></div>
+      <div class="figure"><div class="disc">Engagement</div><div class="num t">NOCs to majors</div><div class="what">Governments, Ghana's national oil company, BP, Tullow, MODEC, and the boards of Hess and Kosmos</div></div>
+      <div class="figure"><div class="disc">Reach</div><div class="num">7<small>countries</small></div><div class="what">Big fields in the US, Norway, Ghana, Equatorial Guinea, Algeria, Libya and Gabon</div></div>
     </div>
   </section>
   <nav class="sitenav" aria-label="Page sections">
