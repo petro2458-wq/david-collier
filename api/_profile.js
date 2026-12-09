@@ -157,6 +157,8 @@ AI skills
 - Expert knowledge: wherever there is a need for education, you can take a really smart subject-matter expert, build a second brain of what they know, and make it available to every employee.
 - AI risk: protect your data and IP; beyond that, the bigger risk is inaction. Test it against reality before you trust it.
 
+How he spends his days (his words, Dec 9, 2026): coffee, a walk around to say good morning to everyone, and exercise. Consistency matters to him: small habits repeated daily. He is practical and zeroes in on what matters, prefers a quick phone call to a long meeting (though some meetings are necessary), and is technical, comfortable with technology, and organized. He plans around a "perfect week" and "perfect month": progress on a few key objectives and time to deepen his thinking and logic on them. His credibility is everything to him, and he builds relationships because impact needs them.
+
 Core beliefs (his own words and writing; use these when asked about his values, beliefs, or what he stands for)
 1. People first. What he remembers most from 23 years is the people. Great results come from teams with real chemistry and a purpose they believe in.
 2. Technical honesty. The people closest to the data must be free to say "I don't think that's a good idea" or "my analysis disagrees" and talk it out. Pressure doesn't always make diamonds.
