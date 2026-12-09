@@ -94,14 +94,25 @@ section { display: grid; gap: 20px; }
 .video strong { display: block; color: var(--fg); font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 4px; }
 
 /* Key figures */
-.figures { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.figure { padding: 20px 20px 18px 0; display: grid; gap: 4px; border-left: 1px solid var(--line); min-width: 0; }
-.figure + .figure { padding-left: 20px; }
-.figure:first-child { border-left: 0; }
-.figure .num { font-family: var(--font-mono); font-size: 1.55rem; font-weight: 600; color: var(--fg); }
-.figure .num small { font-size: 0.85rem; color: var(--muted); margin-left: 4px; }
-.figure .disc { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 6px; }
-.figure .what { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); line-height: 1.4; }
+.figures { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; }
+.figure { padding: 14px 0 0; display: grid; gap: 6px; align-content: start; border-top: 3px solid var(--line); min-width: 0; }
+.figure.ops { border-top-color: var(--accent); }
+.figure .disc { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.figure.ops .disc { color: var(--accent); }
+.figure .num { font-family: var(--font-display); font-size: 2.35rem; font-weight: 500; line-height: 1.05; color: var(--fg); }
+.figure.ops .num { color: var(--accent); }
+.figure .num small { font-family: var(--font-body); font-size: 0.8rem; color: var(--muted); margin-left: 5px; font-weight: 400; }
+.figure .what { font-size: 0.88rem; line-height: 1.4; color: var(--fg); }
+
+/* Site nav */
+.sitenav { position: sticky; top: 0; z-index: 40; display: flex; gap: 4px; align-items: center; overflow-x: auto; white-space: nowrap; padding: 10px 130px 10px 0; background: var(--bg); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-block: -24px; scrollbar-width: none; }
+.sitenav::-webkit-scrollbar { display: none; }
+.sitenav a { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); text-decoration: none; padding: 8px 12px; border-bottom: 2px solid transparent; }
+.sitenav a:hover, .sitenav a.on { color: var(--accent); border-bottom-color: var(--accent); }
+.to-top { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px)); z-index: 45; display: none; align-items: center; gap: 6px; height: 40px; padding: 0 14px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; text-decoration: none; }
+.to-top.show { display: inline-flex; }
+.to-top:hover { border-color: var(--accent); color: var(--accent); }
+section[id] { scroll-margin-top: 64px; }
 
 /* Story */
 .story { display: grid; gap: 14px; }
@@ -204,8 +215,9 @@ footer p { max-width: none; }
 @media (max-width: 820px) {
   .hero { grid-template-columns: minmax(0, 1fr); }
   .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .figure:nth-child(3), .figure:nth-child(5) { border-left: 0; }
-  .figure:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .figure .num { font-size: 2rem; }
+  .sitenav { padding-right: 0; margin-block: -16px; }
+  .sitenav a { padding: 8px 10px; }
   .skills, .two-col, .acc { grid-template-columns: minmax(0, 1fr); }
   .wrap { gap: 56px; padding-block: 28px 48px; }
 }
@@ -297,13 +309,16 @@ sync();b.addEventListener('click',function(){var d=r.dataset.theme!=='dark';if(d
 
   <section aria-label="Key figures">
     <div class="figures">
-      <div class="figure"><div class="disc">Operations</div><div class="num">30,000+<small>bopd</small></div><div class="what">High-PI deepwater wells I personally started up</div></div>
-      <div class="figure"><div class="disc">Production</div><div class="num">100,000<small>bopd</small></div><div class="what">Jubilee gross, kept producing through gas limits and a turret bearing failure</div></div>
+      <div class="figure ops"><div class="disc">Operations</div><div class="num">30,000+<small>bopd</small></div><div class="what">Deepwater wells I personally started up</div></div>
+      <div class="figure ops"><div class="disc">Production</div><div class="num">100,000<small>bopd</small></div><div class="what">Jubilee, kept producing through gas limits and a failed turret bearing</div></div>
       <div class="figure"><div class="disc">Subsurface</div><div class="num">$1B<small>capex</small></div><div class="what">Okume Complex: 32 wells, to and through first oil, ramped to 80,000 bopd</div></div>
       <div class="figure"><div class="disc">Leadership</div><div class="num">120,000<small>bopd</small></div><div class="what">Hess Africa, 30% of company production, with 39 geoscientists and engineers</div></div>
       <div class="figure"><div class="disc">Partner seat</div><div class="num">$600MM<small>a year</small></div><div class="what">Valhall capital influenced as BP's partner, on Hess's largest asset</div></div>
     </div>
   </section>
+  <nav class="sitenav" aria-label="Page sections">
+    <a href="#story">Story</a><a href="#accomplishments">Accomplishments</a><a href="#experience">Career log</a><a href="#skills">Skills</a><a href="#beyond">Trading and AI</a><a href="#how">How I work</a><a href="#references">References</a><a href="#contact">Contact</a>
+  </nav>
 
   <section id="story">
     <div class="section-head"><div class="eyebrow">About</div><h2>My story, in chapters</h2></div>
@@ -642,5 +657,12 @@ const SID = (() => { try { let v = sessionStorage.getItem('sid'); if (!v) { v = 
 </script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<a class="to-top" id="toTop" href="#" aria-label="Back to top">&uarr; Top</a>
+<script>
+(function(){var t=document.getElementById('toTop'),links=[].slice.call(document.querySelectorAll('.sitenav a'));
+t.addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:'smooth'});});
+function upd(){t.classList.toggle('show',window.scrollY>700);var cur=null;links.forEach(function(a){var el=document.querySelector(a.getAttribute('href'));if(el&&el.getBoundingClientRect().top<120)cur=a;});links.forEach(function(a){a.classList.toggle('on',a===cur);});}
+window.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
 </body>
 </html>
