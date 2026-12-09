@@ -94,7 +94,7 @@ section { display: grid; gap: 20px; }
 .video strong { display: block; color: var(--fg); font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 4px; }
 
 /* Key figures */
-.figures { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.figures { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .figure { padding: 20px 20px 18px 0; display: grid; gap: 4px; border-left: 1px solid var(--line); min-width: 0; }
 .figure + .figure { padding-left: 20px; }
 .figure:first-child { border-left: 0; }
@@ -204,7 +204,7 @@ footer p { max-width: none; }
 @media (max-width: 820px) {
   .hero { grid-template-columns: minmax(0, 1fr); }
   .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .figure:nth-child(3) { border-left: 0; }
+  .figure:nth-child(3), .figure:nth-child(5) { border-left: 0; }
   .figure:nth-child(n+3) { border-top: 1px solid var(--line); }
   .skills, .two-col, .acc { grid-template-columns: minmax(0, 1fr); }
   .wrap { gap: 56px; padding-block: 28px 48px; }
@@ -279,11 +279,12 @@ sync();b.addEventListener('click',function(){var d=r.dataset.theme!=='dark';if(d
         <h3>Roles</h3>
         <p>I want to work for an operator.</p>
         <ul class="plain-list">
+          <li>Production or operations leader on an operated asset</li>
           <li>Subsurface leader on an operated asset</li>
           <li>Asset leader on an operated asset</li>
           <li>AI implementation in E&amp;P</li>
         </ul>
-        <p class="versatile"><em>I bring broad geographic and technical experience across operations, subsurface, commercial, and leadership, on both operated and partner assets. I'm highly suited to lead subsurface or an operated asset, and to help oil companies implement AI across their business.</em></p>
+        <p class="versatile"><em>I bring broad geographic and technical experience across operations, subsurface, commercial, and leadership, on both operated and partner assets. I'm highly suited to lead production, operations, or subsurface, or an operated asset, and to help oil companies implement AI across their business.</em></p>
         <p>Being part of the AI revolution is really exciting to me.</p>
       </div>
       <div>
@@ -297,6 +298,7 @@ sync();b.addEventListener('click',function(){var d=r.dataset.theme!=='dark';if(d
   <section aria-label="Key figures">
     <div class="figures">
       <div class="figure"><div class="disc">Production &amp; operations</div><div class="num">30,000+<small>bopd</small></div><div class="what">High-PI deepwater wells I personally started up</div></div>
+      <div class="figure"><div class="disc">Production &amp; operations</div><div class="num">100,000<small>bopd</small></div><div class="what">Jubilee gross, kept producing through gas limits and a turret bearing failure</div></div>
       <div class="figure"><div class="disc">Subsurface &amp; development</div><div class="num">$1B<small>capex</small></div><div class="what">Okume Complex: 32 wells, to and through first oil, ramped to 80,000 bopd</div></div>
       <div class="figure"><div class="disc">Leadership</div><div class="num">120,000<small>bopd</small></div><div class="what">Hess Africa, 30% of company production, with 39 geoscientists and engineers</div></div>
       <div class="figure"><div class="disc">Partner &amp; commercial</div><div class="num">$600MM<small>a year</small></div><div class="what">Valhall capital influenced as BP's partner, on Hess's largest asset</div></div>
